@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://bbvefbmev72sl"]
+
+[ext_resource type="PackedScene" uid="uid://d0cj2r8jwigku" path="res://addons/2026_07_05_gdp_atlas/3d/standing_atlas/standing_atlas_reference.glb" id="1_17qqx"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_17qqx"]
+
+[node name="DemoPivotDraft" type="Node3D" unique_id=577648465]
+
+[node name="standing_atlas_reference2" parent="." unique_id=1297353884 instance=ExtResource("1_17qqx")]
+
+[node name="BackHumanGrab" type="Node3D" parent="." unique_id=1332716859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4968565, -0.12625697)
+
+[node name="SpineCenter" type="Node3D" parent="BackHumanGrab" unique_id=1888220751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.40658545, 0.12625697)
+
+[node name="SpineBodyRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter" unique_id=846880443]
+
+[node name="SpineBodyRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY" unique_id=1923046158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06716478, 0)
+
+[node name="ShoulderRightRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX" unique_id=1942257817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.103268266, 0.43196368, 0)
+
+[node name="ShoulderRightRotateZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX" unique_id=83070308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.10304934, -0.054555535, 0)
+
+[node name="ShoulderRightRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ" unique_id=1322668597]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.072740614, -0.15154314, 0)
+
+[node name="ElbowRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY" unique_id=1571088921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023762882, -0.16931081, 0)
+
+[node name="BeforeHandRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX" unique_id=1691072245]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.045421064, -0.16086626, 0)
+
+[node name="HandRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX" unique_id=1910494316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.011018693, -0.08817148, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=2135892282]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017275333, -0.09609395, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ" unique_id=1228969478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ/HandFingerZ" unique_id=1272618440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="HandFingerZ2" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=1659705419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017275333, -0.09609395, 0.019657075)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ2" unique_id=771829197]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ2/HandFingerZ" unique_id=370591557]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="HandFingerZ3" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=45919374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.017275333, -0.09609395, 0.045390002)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ3" unique_id=1783317933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderRightRotateX/ShoulderRightRotateZ/ShoulderRightRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ3/HandFingerZ" unique_id=1294858882]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="ShoulderLeftRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX" unique_id=1946991841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.103268266, 0.43196368, 0)
+
+[node name="ShoulderLeftRotateZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX" unique_id=1143067074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.30712718, -0.054555535, 0)
+
+[node name="ShoulderLeftRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ" unique_id=700346733]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.056436896, -0.11732936, 0)
+
+[node name="ElbowRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY" unique_id=637291503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.043070316, -0.19455874, 0)
+
+[node name="BeforeHandRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX" unique_id=1583667552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.055159092, -0.1654774, 0)
+
+[node name="HandRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX" unique_id=1569784302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.0925262, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=1599262473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00625664, -0.18426543, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ" unique_id=1373904534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ/HandFingerZ" unique_id=1111459237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="HandFingerZ2" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=1975653785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00625664, -0.18426543, 0.019657075)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ2" unique_id=238278532]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ2/HandFingerZ" unique_id=2038133914]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="HandFingerZ3" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY" unique_id=276207257]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00625664, -0.18426543, 0.045390002)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ3" unique_id=833026569]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03886944, 0)
+
+[node name="HandFingerZ" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/ShoulderLeftRotateX/ShoulderLeftRotateZ/ShoulderLeftRotateY/ElbowRotateX/BeforeHandRotateX/HandRotateY/HandFingerZ3/HandFingerZ" unique_id=1327478434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.035630286, 0)
+
+[node name="NeckX" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX" unique_id=983373330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48743236, 0.02743037)
+
+[node name="NeckY" type="Node3D" parent="BackHumanGrab/SpineCenter/SpineBodyRotateY/SpineBodyRotateX/NeckX" unique_id=1153174023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02921927, 0)
+
+[node name="Legs" type="Node3D" parent="BackHumanGrab/SpineCenter" unique_id=535612034]
+
+[node name="MotorRightRotateX" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs" unique_id=377624202]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11963081, -0.07069087, 0)
+
+[node name="MotorRightRotateZ" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX" unique_id=1828924159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06269559, -0.034919024, 0)
+
+[node name="MotorRightRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX/MotorRightRotateZ" unique_id=687048099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.026189268, -0.07063174, 0)
+
+[node name="MotorRightKneeX" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX/MotorRightRotateZ/MotorRightRotateY" unique_id=398712101]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.36429375, 0)
+
+[node name="MotorRightFootX" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX/MotorRightRotateZ/MotorRightRotateY/MotorRightKneeX" unique_id=1827211238]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.39385802, 0)
+
+[node name="MotorRightRotateX2" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs" unique_id=477834606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.11147392, -0.07069087, 0)
+
+[node name="MotorRightRotateZ" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX2" unique_id=358372627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.059815407, -0.029907703, 0)
+
+[node name="MotorRightRotateY" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX2/MotorRightRotateZ" unique_id=1793014080]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.026982963, -0.11824858, 0)
+
+[node name="MotorRightKneeX" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX2/MotorRightRotateZ/MotorRightRotateY" unique_id=1570326473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.31581908, 0)
+
+[node name="MotorRightFootX" type="Node3D" parent="BackHumanGrab/SpineCenter/Legs/MotorRightRotateX2/MotorRightRotateZ/MotorRightRotateY/MotorRightKneeX" unique_id=1285043848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.39385802, 0)
+
+[node name="HeightOf190cm" type="MeshInstance3D" parent="." unique_id=417087757]
+transform = Transform3D(0.8204165, 0, 0, 0, 1.9, 0, 0, 0, 0.40264443, 0, 0.95, 0)
+visible = false
+mesh = SubResource("BoxMesh_17qqx")
